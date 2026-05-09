@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Hugot Machine</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>💔 The Hugot Machine</h1>
+        <p>Choose your current mood to get your daily dose of reality.</p>
+
+        <select id="moodSelector">
+            <option value="none">-- Select a Mood --</option>
+            <option value="bitter">Bitter</option>
+            <option value="sad">Sad</option>
+            <option value="healing">Healing</option>
+        </select>
+
+        <div class="controls">
+            <button id="generateBtn">Hugot Me!</button>
+            <button id="clearBtn">Move On (Clear)</button>
+        </div>
+
+        <div id="quoteDisplay" class="quote-box">
+            Waiting for your feelings...
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
